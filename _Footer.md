@@ -1,1 +1,1 @@
-*[ 문의사항 및 의견 전달 ]* 프로그래머스 교육팀. learn@programmers.co.kr, 02-539-188
+**[ 문의사항 및 의견 전달 ]** 프로그래머스 교육팀. learn@programmers.co.kr, 02-539-188
