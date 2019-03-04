@@ -4,5 +4,7 @@
 ***
 
 # Zoom 설치
-    * 아래의 주소로 접속해서, Zoom Client for Meetings 를 다운로드 받습니다.
-    * https://zoom.us/download#client_4meeting
+* 아래의 주소로 접속해서, Zoom Client for Meetings 를 다운로드 받습니다.
+* https://zoom.us/download#client_4meeting
+
+# Zoom 설치 후
